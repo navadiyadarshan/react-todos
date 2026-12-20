@@ -3,7 +3,7 @@ export const SITE = {
   url: 'https://digi-todos.netlify.app',
   host: 'digi-todos.netlify.app',
   author: 'Darshan Navadiya',
-  email: 'ddarshan.navadiya3156@gmail.com',
+  email: 'darshan.navadiya3156@gmail.com',
   portfolio: 'https://darshan-navadiya.netlify.app',
   profile: 'https://github.com/navadiyadarshan',
   repo: 'https://github.com/navadiyadarshan/react-todos',

@@ -8,15 +8,16 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate', // Automatically updates the service worker when a new version is deployed
-      includeAssets: ['favicon.ico', 'robots.txt', 'apple-touch-icon.png'], // Include your assets here
+      includeAssets: ['logo.png', 'ios/180.png', 'screenshots/screenshot-1.png'], // Kept offline
       manifest: {
-        name: 'To dos',
-        short_name: 'todos',
-        description: 'This is a to-do list app.',
-        start_url: '/',
+        id: '/', // Keeps existing installs the same app now that start_url has changed
+        name: 'Digi Todos',
+        short_name: 'Todos',
+        description: 'A free to-do list for daily, weekly and one-off tasks.',
+        start_url: '/app',
         display: 'standalone', // Fullscreen experience without browser UI
-        background_color: '#2A2A2A',
-        theme_color: '#2A2A2A',
+        background_color: '#2a2a2a',
+        theme_color: '#2a2a2a',
         "icons": [
           {
             "src": "windows11/SmallTile.scale-100.png",
@@ -483,8 +484,12 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // Workbox configuration to handle caching strategies
-        globPatterns: ['**/*.{js,css,html,png,jpg,jpeg,svg}'],
+        globPatterns: ['**/*.{js,css,woff2}'],
+        // scripts/prerender.js writes this empty page after the build. It opens any
+        // address offline, so the built HTML pages do not need to be cached.
+        additionalManifestEntries: [{ url: '/app-shell.html', revision: Date.now().toString() }],
+        navigateFallback: '/app-shell.html',
+        navigateFallbackDenylist: [/\.[a-z0-9]+$/i],
       },
     })
   ]

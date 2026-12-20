@@ -68,7 +68,7 @@ const jsonLdFor = (path) => {
       applicationCategory: 'ProductivityApplication',
       operatingSystem: 'Any',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      author: { '@type': 'Person', name: SITE.author, url: SITE.profile },
+      author: { '@type': 'Person', name: SITE.author, url: SITE.portfolio, sameAs: SITE.profile },
       license: `${SITE.url}/mit-license`,
     };
   }

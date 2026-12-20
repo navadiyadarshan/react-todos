@@ -34,7 +34,7 @@ export default function Footer() {
         ))}
       </div>
       <div className="wrap footer-end">
-        <p>© 2025 {SITE.author}. Open source under the MIT License.</p>
+        <p>© 2025 <a href={SITE.portfolio}>{SITE.author}</a>. Open source under the MIT License.</p>
         <p><a href={SITE.repo}>Source code on GitHub</a></p>
       </div>
     </footer>

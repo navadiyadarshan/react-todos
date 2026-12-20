@@ -52,5 +52,5 @@ change, fork the project, run `npm run lint` and `npm run build`, then open a pu
 
 ## License
 
-[MIT](LICENSE) © 2025 Darshan Navadiya. You can use, change, share and sell the code if you keep the copyright and
+[MIT](LICENSE) © 2025 [Darshan Navadiya](https://darshan-navadiya.netlify.app). You can use, change, share and sell the code if you keep the copyright and
 license notice. The libraries it uses keep their own licenses: React, React Router and Vite are MIT, and Lucide is ISC.

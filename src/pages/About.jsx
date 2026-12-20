@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { Code, Mail } from 'lucide-react';
+import { Code, Globe, Mail } from 'lucide-react';
 import { SITE } from '../data/site';
 import CheckList from '../components/home/CheckList';
 import PageHeader from '../components/PageHeader';
@@ -30,6 +30,7 @@ export default function About() {
             <p>Full stack developer</p>
             <p>Anand, Gujarat, India</p>
             <ul>
+              <li><a href={SITE.portfolio}><Globe size={20} aria-hidden="true" /> My website</a></li>
               <li><a href={SITE.profile}><Code size={20} aria-hidden="true" /> GitHub</a></li>
               <li><Link to="/contact"><Mail size={20} aria-hidden="true" /> Send a message</Link></li>
             </ul>
